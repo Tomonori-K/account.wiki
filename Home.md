@@ -32,8 +32,11 @@ d. REST Client
 $ git clone https://github.com/Tomonori-K/account.git
 ```` 
 
-参考資料
-・Springプロジェクト作成
+参考資料  
+・Springプロジェクト作成  
 https://kohei.life/spring-vscode/
+  
+・h2関連  
+https://www.lifestyle12345.com/2019/04/h2-database-spring-boot.html
 
 
