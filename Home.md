@@ -8,6 +8,12 @@ $ ./gradlew bootrun
 ※accoutAPI直下
 ````
 
+#### Java停止
+````
+$ [Ctrl + C]
+※accoutAPI直下
+````
+
 #### 操作
 API(Java)  
 http://localhost:8080/xxx  
